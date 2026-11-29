@@ -25,3 +25,18 @@ tests/test_core.py
 ```
 python -c "from yinshuigongcheng.core import channel"
 ```
+
+---
+
+<!-- daotong-oss -->
+## Open Source · 开源信息
+
+**English**: 引水工程 (yinshuigongcheng) — part of the ZONGYUAN Daotong operator suite. 认知归流管道体：种子登记、引水灌溉、成熟归流；渠不通者搁浅待援。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
+
+- **License / 许可证**: MIT
+- **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
+- **算子 / Operators**: `yinshuigongcheng.channel.v1`
+- **MCP 工具 / Tools**: `channel_default`
+- **关键词 / Keywords**: 道统、宗源、MCP、Model-Context-Protocol、AI-Agent、算子、ZONGYUAN、yinshuigongcheng、引水工程
+- **总目录 / Catalog**: https://www.huodouai.com/daotong/ ｜ [机器可读目录](https://www.huodouai.com/daotong/daotong-catalog.json) ｜ [Agent 入口](https://www.huodouai.com/daotong/llms.txt)
+- **仓库 / Repos**: https://cnb.cool/zongyuanroot/yinshuigongcheng
