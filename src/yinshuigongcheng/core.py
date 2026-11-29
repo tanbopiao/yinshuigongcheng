@@ -17,3 +17,10 @@ def channel(seeds: List[Seed], flows: Dict[str, Callable[[Seed], Seed]]) -> Dict
         except Exception as e:
             stranded.append(dict(s, reason=str(e)))
     return {"routed": routed, "stranded": stranded}
+
+def channel_default(seeds: list):
+    """内置引水渠道：irrigate 渠道使种子成熟。"""
+    return channel(seeds, {"irrigate": lambda s: dict(s, grown=True)})
+
+DISPATCH = {"channel_default": channel_default}
+TOOLS_META = {"channel_default": {"desc": "引水归流（内置 irrigate 渠道）", "schema": {"type": "object", "properties": {"seeds": {"type": "array"}}, "required": ["seeds"]}}}
