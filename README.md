@@ -33,7 +33,9 @@ python -c "from yinshuigongcheng.core import channel"
 
 **English**: 引水工程 (yinshuigongcheng) — part of the ZONGYUAN Daotong operator suite. 认知归流管道体：种子登记、引水灌溉、成熟归流；渠不通者搁浅待援。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
 
-- **License / 许可证**: MIT
+- - **Brand / 品牌**: 火斗云智AIOS (Huodou CloudAI AIOS) · 深圳市火斗技术服务有限公司 · https://www.huodouai.com/
+
+**License / 许可证**: MIT
 - **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
 - **算子 / Operators**: `yinshuigongcheng.channel.v1`
 - **MCP 工具 / Tools**: `channel_default`
